@@ -4,10 +4,11 @@ import Avatar from "./Avatar";
 import { useCallback, useState } from "react";
 import MenuItem from "./MenuItem";
 import useRegisterModal from "@/hooks/useRegisterModal";
+import useLogInModal from "@/hooks/useLogInModal";
 
 const UserMenu = () => {
   const registerModal = useRegisterModal();
-  
+  const LogInModal = useLogInModal()
     const [isOpen, setIsOpen] = useState(false)
 
 const toggleOpen = useCallback(() => {
@@ -40,7 +41,7 @@ const toggleOpen = useCallback(() => {
             <div className="flex flex-col cursor-pointer ">
                 <>
                 <MenuItem
-                onClick={()=>{}}
+                onClick={LogInModal.onOpen}
                 label="Login"
                 />
                 <MenuItem

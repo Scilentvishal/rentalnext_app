@@ -3,6 +3,7 @@ import './globals.css'
 import Navbar from '@/components/navbar/Navbar'
 import RegisterModal from '@/components/modals/RegisterModal'
 import ToasterProvider from '@/providers/ToasterProvider'
+import LogInModal from '@/components/modals/LogInModal'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -16,6 +17,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={inter.className}>
         <ToasterProvider />
+       <LogInModal />
        <RegisterModal />
         <Navbar />
         {children}
